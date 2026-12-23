@@ -3,12 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "usts build",
-    "deploy": "wrangler deploy"
+    "build": "usts build"
   },
   "devDependencies": {
     "@violentmonkey/types": "0.3.4",
-    "usts": "0.1.1",
-    "wrangler": "4.156.0"
+    "usts": "0.1.1"
   }
 }

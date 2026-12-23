@@ -1,9 +1,9 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
+  "$schema": "https://esm.sh/wrangler/config-schema.json?raw",
 
   "name": "alt-lineages-userscript",
 
-  "compatibility_date": "2026-07-08",
+  "compatibility_date": "2026-12-10",
 
   "assets": {
     "directory": "./dist",
@@ -14,6 +14,8 @@
     "command": "bun run build",
     "cwd": ".",
   },
+
+  "previews": {},
 
   "observability": { "logs": { "enabled": true } },
 }
