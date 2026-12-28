@@ -6,7 +6,7 @@
     "#lib/*": "./src/lib/*.ts"
   },
   "dependencies": {
-    "@gitbeaker/rest": "44.1.10",
+    "@gitbeaker/rest": "44.2.1",
     "infinibrowser": "0.9.2"
   },
   "devDependencies": {
